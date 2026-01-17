@@ -1,0 +1,44 @@
+# Binaries
+bin/
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Test binary, built with `go test -c`
+*.test
+
+# Output of the go coverage tool, specifically when used with LiteIDE
+*.out
+
+# Dependency directories (remove the comment below to include it)
+# vendor/
+
+# Go workspace file
+go.work
+
+# Node.js
+web/console/node_modules/
+web/console/dist/
+web/console/.DS_Store
+web/console/coverage/
+web/console/.env
+web/console/.env.local
+web/console/.env.development.local
+web/console/.env.test.local
+web/console/.env.production.local
+web/console/npm-debug.log*
+web/console/yarn-debug.log*
+web/console/yarn-error.log*
+
+# IDEs
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+
+# Logs
+logs/
+*.log
